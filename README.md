@@ -1,4 +1,8 @@
 # Disc2iso
-[Windows] DVD/CDなどのデータをISOファイルに変換するツールです。
+[Windows] DVD/CD to ISO converter. This fork adds support for the Russian language, in addition to those already available.
 
-![画面キャプチャー](https://github.com/kenjinote/Disc2iso/wiki/preview.png "画面キャプチャー")
+Eng:
+![Скриншот1](image/screenshot.png "Скриншот1")
+
+Rus:
+![Скриншот2](image/screenshot_rus.JPG "Скриншот2")
